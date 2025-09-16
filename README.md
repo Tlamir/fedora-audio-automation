@@ -1,6 +1,6 @@
-# My Fedora Audio Automation
+# Fedora Audio Automation
 
-I got tired of manually switching between my Logitech 2.1 speakers and 3.5mm headphones every time I boot up. Built this to automatically switch based on time.
+I got tired of manually switching between my speakers and 3.5mm headphones every time I boot up. Built this to automatically switch based on time.
 
 Perfect example of spending hours automating something that takes 0.5 seconds to do manually. But hey, now it's automated!
 
@@ -10,15 +10,6 @@ My script automatically switches between my audio devices when I log in:
 
 - **Daytime (10:00 AM - 12:00 AM/Midnight)**: Uses my Logitech 2.1 speakers (connected via DisplayPort to display)
 - **Nighttime (12:01 AM - 9:59 AM)**: Uses my 3.5mm headphones for quiet late-night sessions
-
-No more forgetting to switch and accidentally blasting music through speakers at 2 AM. The script runs once at login and just works.
-
-## What it does for my setup
-
-My script automatically switches between my audio devices when I log in:
-
-- **Daytime (10:00 AM - 12:00 AM/Midnight)**: Uses my Dell display speakers (connected via DisplayPort)
-- **Nighttime (12:01 AM - 9:59 AM)**: Uses my analog headphones for quiet late-night sessions
 
 No more forgetting to switch and accidentally blasting music through speakers at 2 AM. The script runs once at login and just works.
 
